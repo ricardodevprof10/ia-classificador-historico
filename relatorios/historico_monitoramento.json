@@ -33,5 +33,12 @@
     "versao": "1.0.0",
     "psi": 0.603534,
     "alerta": true
+  },
+  {
+    "data_utc": "2026-12-08T01:16:09.757586+00:00",
+    "modelo": "classificador_historico",
+    "versao": "1.0.0",
+    "psi": 0.603534,
+    "alerta": true
   }
 ]
