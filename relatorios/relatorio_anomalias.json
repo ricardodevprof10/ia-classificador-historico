@@ -2,7 +2,7 @@
   "modelo": "classificador_historico",
   "detector": "IsolationForest",
   "versao_detector": "1.0.0",
-  "data_utc": "2026-12-14T01:11:55.080992+00:00",
+  "data_utc": "2026-12-15T06:52:51.401295+00:00",
   "ambiente": "laboratorio_sintetico",
   "total_solicitacoes": 103,
   "anomalias_detectadas": 4,
