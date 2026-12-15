@@ -4,7 +4,7 @@
     "tipo": "auditoria_exploratoria",
     "ambiente": "laboratorio_sintetico",
     "versao_auditoria": "1.0.0",
-    "data_utc": "2026-12-07T22:27:17.379518+00:00",
+    "data_utc": "2026-12-15T06:04:25.717881+00:00",
     "total_treinamento": 67,
     "total_teste": 12,
     "categorias": [
